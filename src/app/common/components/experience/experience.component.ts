@@ -1,4 +1,4 @@
-import { Component, Input, OnInit } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import { ExperienceCareer, ExperienceItem } from '../../../../data/experience';
 
 @Component({
@@ -7,22 +7,29 @@ import { ExperienceCareer, ExperienceItem } from '../../../../data/experience';
 	styleUrl: './experience.component.scss',
 	standalone: false
 })
-export class ExperienceComponent implements OnInit {
+export class ExperienceComponent {
 
 	@Input() item!: ExperienceItem;
+	@Input() isLast = false;
 
-	get career(): ExperienceCareer {
-		if (this.item.career.length !== 1) {
-			throw new Error("Experience item has multiple career entries, which is not supported in this component.");
-		}
-
-		return this.item.career[0];
+	get sortedCareers(): ExperienceCareer[] {
+		return [...(this.item?.career ?? [])].sort((a, b) => a.order - b.order);
 	}
 
-	constructor() {}
-
-	ngOnInit(): void {
-
+	get dateRange(): string {
+		return this.formatRange(this.item?.start, this.item?.end, this.item?.current);
 	}
 
+	careerDateRange(career: ExperienceCareer): string {
+		return this.formatRange(career.start, career.end, career.current);
+	}
+
+	careerDescription(career: ExperienceCareer): string {
+		return (career.description ?? []).join(' ');
+	}
+
+	private formatRange(start: string | undefined, end: string | undefined, current: boolean | undefined): string {
+		const endLabel = current ? 'Present' : (end ?? '');
+		return [start ?? '', endLabel].filter(Boolean).join(' — ');
+	}
 }

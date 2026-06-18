@@ -1,0 +1,22 @@
+<footer class="footer">
+	<div class="footer-inner">
+		<div class="left">
+			<span class="badge">DN</span>
+			<div>
+				<div class="name">{{ fullName }}</div>
+				<div class="meta">{{ city }} · {{ time }} local</div>
+			</div>
+		</div>
+		<div class="right">
+			<a *ngFor="let link of personalInformation.links"
+				[href]="link.url"
+				target="_blank"
+				rel="noopener noreferrer"
+				class="link">{{ link.name }}</a>
+			<a *ngIf="personalInformation.email"
+				[href]="'mailto:' + personalInformation.email"
+				class="link">Email</a>
+			<span class="copyright">© {{ year }}</span>
+		</div>
+	</div>
+</footer>

@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { APIService } from '../../../../services/api.service';
-import { PersonalInfoLink } from '../../../../data/personalInformation';
+import { About } from '../../../../data/about';
 
 @Component({
 	selector: 'top-bar',
@@ -10,16 +10,13 @@ import { PersonalInfoLink } from '../../../../data/personalInformation';
 })
 export class TopBarComponent implements OnInit {
 
-	items: PersonalInfoLink[] = [];
+	about: About = { headline: '', content: '', cv_link: '' };
 
-	constructor(public api: APIService) {
-
-	}
+	constructor(public api: APIService) {}
 
 	ngOnInit(): void {
-		this.api.getPersonalInformation().subscribe((info) => {
-			this.items = info.data.links;
+		this.api.getAbout().subscribe((res) => {
+			this.about = res.data;
 		});
 	}
-
 }

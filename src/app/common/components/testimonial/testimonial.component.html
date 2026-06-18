@@ -1,0 +1,13 @@
+<figure class="testimonial">
+	<svg width="26" height="26" viewBox="0 0 24 24" [attr.fill]="quoteFill">
+		<path d="M10 11H6.5a.5.5 0 0 1-.5-.5V8a3 3 0 0 1 3-3 1 1 0 0 0 0-2 5 5 0 0 0-5 5v9a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2Zm9 0h-3.5a.5.5 0 0 1-.5-.5V8a3 3 0 0 1 3-3 1 1 0 0 0 0-2 5 5 0 0 0-5 5v9a2 2 0 0 0 2 2h4a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2Z" />
+	</svg>
+	<blockquote class="quote">{{ item.quote }}</blockquote>
+	<figcaption class="caption">
+		<span class="avatar" [style.background]="avatarGradient">{{ item.initials }}</span>
+		<div>
+			<div class="name">{{ item.author_name }}</div>
+			<div class="role">{{ item.author_role }}</div>
+		</div>
+	</figcaption>
+</figure>

@@ -1,0 +1,41 @@
+<section id="contact" class="contact-section">
+	<div class="aurora"></div>
+
+	<div class="section-inner">
+		<div class="header">
+			<div class="eyebrow">05 — Contact</div>
+			<h2 class="title">Let's build something.</h2>
+			<p class="subtitle">Have a role, a project, or just want to talk systems? My inbox is open.</p>
+		</div>
+
+		<div class="grid">
+			<a class="card"
+				*ngFor="let card of cards"
+				[href]="card.href"
+				[attr.target]="card.external ? '_blank' : null"
+				[attr.rel]="card.external ? 'noopener noreferrer' : null">
+				<div>
+					<div class="label">{{ card.label }}</div>
+					<div class="value">{{ card.value }}</div>
+				</div>
+				<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#7a7a82" stroke-width="2"
+					stroke-linecap="round" stroke-linejoin="round">
+					<path d="M7 17 17 7" />
+					<path d="M7 7h10v10" />
+				</svg>
+			</a>
+		</div>
+
+		<div class="cv-row" *ngIf="about.cv_link">
+			<a class="cv-button" [href]="about.cv_link" target="_blank" rel="noopener noreferrer">
+				<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+					stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+					<path d="M12 3v12" />
+					<path d="m7 11 5 5 5-5" />
+					<path d="M5 21h14" />
+				</svg>
+				Download CV
+			</a>
+		</div>
+	</div>
+</section>

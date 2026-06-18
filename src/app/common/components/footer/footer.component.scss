@@ -1,0 +1,74 @@
+:host {
+	display: block;
+}
+
+.footer {
+	border-top: 1px solid rgba(255, 255, 255, 0.06);
+	padding: 40px 0;
+}
+
+.footer-inner {
+	max-width: 1120px;
+	margin: 0 auto;
+	padding: 0 24px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 20px;
+}
+
+.left {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 30px;
+	height: 30px;
+	border-radius: 8px;
+	border: 1px solid rgba(255, 255, 255, 0.18);
+	background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.02));
+	font-family: 'Geist Mono', monospace;
+	font-size: 12px;
+	color: #fafafa;
+}
+
+.name {
+	font-size: 13.5px;
+	color: #c4c4ca;
+}
+
+.meta {
+	font-family: 'Geist Mono', monospace;
+	font-size: 12px;
+	color: #6e6e76;
+}
+
+.right {
+	display: flex;
+	align-items: center;
+	gap: 18px;
+}
+
+.link {
+	font-family: 'Geist Mono', monospace;
+	font-size: 13px;
+	color: #8a8a90;
+	text-decoration: none;
+	transition: color .2s;
+
+	&:hover {
+		color: #fafafa;
+	}
+}
+
+.copyright {
+	font-family: 'Geist Mono', monospace;
+	font-size: 12px;
+	color: #5a5a60;
+}

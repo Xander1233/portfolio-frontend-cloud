@@ -1,0 +1,41 @@
+:host {
+	display: block;
+}
+
+.section-header {
+	display: block;
+}
+
+.eyebrow {
+	font-family: 'Geist Mono', monospace;
+	font-size: 12px;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: #6e6e76;
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+
+.line {
+	width: 24px;
+	height: 1px;
+	background: rgba(255, 255, 255, 0.25);
+	display: inline-block;
+}
+
+.title {
+	margin: 16px 0 0;
+	font-size: clamp(30px, 4vw, 46px);
+	font-weight: 600;
+	letter-spacing: -0.03em;
+	color: #f5f5f7;
+}
+
+.description {
+	margin: 14px 0 0;
+	max-width: 520px;
+	font-size: 17px;
+	line-height: 1.6;
+	color: #8a8a90;
+}

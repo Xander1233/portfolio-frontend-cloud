@@ -1,7 +1,16 @@
-<div class="container">
-	<p-timeline [value]="experiences.items">
-		<ng-template #content let-event>
-			<experience [item]="event" />
-		</ng-template>
-	</p-timeline>
-</div>
+<section id="experience" class="experience-section">
+	<div class="section-inner">
+		<section-header
+			eyebrow="03 — Experience"
+			title="Where I've worked">
+		</section-header>
+
+		<div class="experience-list">
+			<experience
+				*ngFor="let item of experiences.items; let last = last"
+				[item]="item"
+				[isLast]="last">
+			</experience>
+		</div>
+	</div>
+</section>

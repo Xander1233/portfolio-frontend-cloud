@@ -7,4 +7,5 @@ export interface SkillItem {
 	level: number;
 	logo: string;
 	logo_color: string;
+	category?: string;
 }

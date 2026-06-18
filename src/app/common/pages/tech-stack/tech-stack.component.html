@@ -1,8 +1,20 @@
-<div class="container flex flex-row justify-center w-full">
-	<div class="inner-container flex flex-row flex-wrap gap-4 justify-start content-start">
-		<technologie-item
-			*ngFor="let item of stack.items"
-			[item]="item"
-		></technologie-item>
+<section id="stack" class="stack-section">
+	<div class="section-inner">
+		<section-header
+			eyebrow="01 — Stack"
+			title="Technologies & tools"
+			description="The languages, frameworks, and infrastructure I reach for to ship reliable software, though I'm just as comfortable learning something new when the job calls for it.">
+		</section-header>
+
+		<div class="stack-grid">
+			<div class="stack-card" *ngFor="let group of groups">
+				<div class="category-label">{{ group.category }}</div>
+				<div class="chips">
+					<span class="chip"
+						*ngFor="let item of group.items"
+						[style.--skill-color]="item.logo_color || null">{{ item.name }}</span>
+				</div>
+			</div>
+		</div>
 	</div>
-</div>
+</section>

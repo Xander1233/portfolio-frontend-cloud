@@ -1,23 +1,27 @@
 import { NgModule } from "@angular/core";
-import { BrowserAnimationsModule } from "@angular/platform-browser/animations";
-import { PrimeNGModule } from "../primeng/primeng.module";
 import { TopBarComponent } from "./top-bar/top-bar.component";
 import { RouterModule } from "@angular/router";
 import { CommonModule } from "@angular/common";
-import { HeadlineComponent } from "./headline/headline.component";
 import { ExperienceComponent } from "./experience/experience.component";
-import { TechnologieItemComponent } from "./technologie-item/technologie-item.component";
+import { HeroComponent } from "./hero/hero.component";
+import { SectionHeaderComponent } from "./section-header/section-header.component";
+import { WorkItemComponent } from "./work-item/work-item.component";
+import { TestimonialComponent } from "./testimonial/testimonial.component";
+import { FooterComponent } from "./footer/footer.component";
 
 const components: any[] = [
 	TopBarComponent,
-	HeadlineComponent,
 	ExperienceComponent,
-	TechnologieItemComponent
+	HeroComponent,
+	SectionHeaderComponent,
+	WorkItemComponent,
+	TestimonialComponent,
+	FooterComponent
 ];
 
 @NgModule({
 	declarations: components,
 	exports: [components],
-	imports: [BrowserAnimationsModule, PrimeNGModule, RouterModule, CommonModule]
+	imports: [RouterModule, CommonModule]
 })
 export class ComponentsModule { }

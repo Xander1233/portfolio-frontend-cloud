@@ -1,0 +1,34 @@
+<a class="work-card" [href]="item.url" target="_blank" rel="noopener noreferrer">
+	<div class="content">
+		<div class="header-row">
+			<span class="number">{{ orderLabel }}</span>
+			<span *ngIf="item.badge" [class]="badgeClass">
+				{{ item.badge }}
+			</span>
+		</div>
+		<h3 class="title">{{ item.title }}</h3>
+		<p class="description">{{ item.description }}</p>
+		<div class="tags" *ngIf="item.tags?.length">
+			<span class="tag" *ngFor="let tag of item.tags">{{ tag }}</span>
+		</div>
+	</div>
+
+	<div class="preview">
+		<div class="preview-header">{{ item.preview_title || 'terminal' }}</div>
+		<div class="preview-body">
+			<div class="preview-line" *ngFor="let line of item.preview_lines">
+				<span class="preview-seg"
+					*ngFor="let seg of line.segments"
+					[style.color]="seg.color || null">{{ seg.text === "" ? " " : seg.text }}</span>
+			</div>
+		</div>
+	</div>
+
+	<span class="arrow">
+		<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+			stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+			<path d="M7 17 17 7" />
+			<path d="M7 7h10v10" />
+		</svg>
+	</span>
+</a>

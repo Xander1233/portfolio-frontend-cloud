@@ -1,7 +1,23 @@
-<div class="menubar">
-    <div *ngFor="let link of items">
-        <a [href]="link.url" target="_blank" rel="noopener noreferrer" class="p-button text-lg font-bold hover:underline">
-            {{ link.name }}
-        </a>
-    </div>
-</div>
+<header class="header">
+	<div class="container">
+		<a href="#top" class="top-button">
+			<span class="initials">DN</span>
+			<span class="name">David Neidhart</span>
+		</a>
+		<nav class="navigation">
+			<a href="#stack" class="nav-button">Stack</a>
+			<a href="#work" class="nav-button">Work</a>
+			<a href="#experience" class="nav-button">Experience</a>
+			<a href="#contact" class="nav-button">Contact</a>
+		</nav>
+		<a *ngIf="about.cv_link" [href]="about.cv_link" target="_blank" rel="noopener noreferrer" class="cv-link">
+			Resume
+			<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+				stroke-linecap="round" stroke-linejoin="round">
+				<path d="M12 3v12" />
+				<path d="m7 11 5 5 5-5" />
+				<path d="M5 21h14" />
+			</svg>
+		</a>
+	</div>
+</header>

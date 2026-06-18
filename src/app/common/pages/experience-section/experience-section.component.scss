@@ -1,7 +1,19 @@
-.container {
-	width: 100%;
+:host {
+	display: block;
 }
 
-::ng-deep .p-timeline .p-timeline-event-opposite {
-	display: none !important;
+.experience-section {
+	position: relative;
+	padding: 120px 0;
+	border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.section-inner {
+	max-width: 1120px;
+	margin: 0 auto;
+	padding: 0 24px;
+}
+
+.experience-list {
+	margin-top: 48px;
 }

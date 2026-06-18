@@ -1,0 +1,47 @@
+<section class="hero">
+	<div class="aurora aurora-1"></div>
+	<div class="aurora aurora-2"></div>
+	<div class="aurora-fade"></div>
+
+	<div class="hero-inner">
+		<div class="hero-content">
+			<div class="availability-pill" *ngIf="about.availability_text">
+				<span class="ping-wrap">
+					<span class="ping"></span>
+					<span class="dot"></span>
+				</span>
+				<span class="availability-text">{{ about.availability_text }}</span>
+			</div>
+
+			<h1 class="name">{{ fullName }}</h1>
+
+			<div class="subtitle" *ngIf="about.subtitle">{{ about.subtitle }}</div>
+
+			<p class="description" *ngIf="about.content">{{ about.content }}</p>
+
+			<div class="meta">
+				<span class="meta-location">
+					<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+						<path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+						<circle cx="12" cy="10" r="3" />
+					</svg>
+					{{ locationLabel }}
+				</span>
+				<span class="meta-sep">/</span>
+				<span>{{ time }} local</span>
+			</div>
+
+			<div class="actions">
+				<a href="#work" class="btn btn-primary">
+					View selected work
+					<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+						stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+						<path d="M5 12h14" />
+						<path d="m12 5 7 7-7 7" />
+					</svg>
+				</a>
+				<a href="#contact" class="btn btn-secondary">Get in touch</a>
+			</div>
+		</div>
+	</div>
+</section>

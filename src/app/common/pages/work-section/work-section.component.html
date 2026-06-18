@@ -1,0 +1,31 @@
+<section id="work" class="work-section">
+	<div class="section-inner">
+		<section-header
+			eyebrow="02 — Selected work"
+			title="Things I've built"
+			description="Selected work across developer tooling, cloud-native infrastructure, and scalable full-stack platforms.">
+		</section-header>
+
+		<div class="work-list">
+			<work-item
+				*ngFor="let item of projects.items; let i = index"
+				[item]="item"
+				[index]="i">
+			</work-item>
+		</div>
+
+		<div class="github-link-container">
+			<a href="https://github.com/Xander1233?tab=repositories" target="_blank" class="github-link">
+				Browse all other repositories on GitHub
+				<span class="arrow">
+					<svg width="15" height="15"
+						viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+						stroke-linejoin="round">
+						<path d="M7 17 17 7" />
+						<path d="M7 7h10v10" />
+					</svg>
+				</span>
+			</a>
+		</div>
+	</div>
+</section>

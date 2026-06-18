@@ -1,0 +1,42 @@
+:host {
+	display: block;
+}
+
+.work-section {
+	position: relative;
+	padding: 120px 0;
+	border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.section-inner {
+	max-width: 1120px;
+	margin: 0 auto;
+	padding: 0 24px;
+}
+
+.work-list {
+	margin-top: 52px;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.github-link-container {
+	margin-top: 28px;
+	text-align: center;
+}
+
+.github-link {
+	display: inline-flex;
+	align-items: center;
+	gap: 9px;
+	color: #9a9aa2;
+	font-size: 13.5px;
+	font-family: 'Geist Mono', monospace;
+	text-decoration: none;
+	transition: color .2s;
+
+	&:hover {
+		color: #fafafa;
+	}
+}

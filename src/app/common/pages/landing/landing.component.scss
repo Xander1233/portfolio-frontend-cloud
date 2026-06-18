@@ -1,18 +1,15 @@
-.main {
-	width: 100%;
-    display: flex;
-	flex-flow: column nowrap;
-    justify-content: center;
-    align-items: center;
-	height: 80vh;
+:host {
+	display: block;
 }
 
-.section-container {
+.landing {
+	position: relative;
 	width: 100%;
-	padding: 5em 0;
-	gap: 10em;
+	overflow-x: hidden;
+	background: #08080a;
+	color: #ededed;
+}
 
-	.inner-container {
-		width: 40%;
-	}
+main {
+	display: block;
 }
