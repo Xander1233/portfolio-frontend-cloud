@@ -152,8 +152,36 @@
 	transition: transform .3s, color .3s;
 }
 
-@media (max-width: 760px) {
+@media (max-width: 1024px) {
 	.work-card {
 		grid-template-columns: 1fr;
+	}
+
+	.description {
+		max-width: 100%;
+	}
+}
+
+@media (max-width: 700px) {
+	.work-card {
+		padding: 22px;
+		gap: 22px;
+	}
+
+	.title {
+		font-size: 22px;
+	}
+
+	.arrow {
+		top: 18px;
+		right: 18px;
+	}
+
+	.preview {
+		min-width: 0;
+	}
+
+	.preview-body {
+		overflow-x: auto;
 	}
 }

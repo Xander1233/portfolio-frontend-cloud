@@ -129,8 +129,28 @@
 	}
 }
 
+@media (max-width: 1024px) {
+	.contact-section {
+		padding: 112px 0;
+	}
+}
+
 @media (max-width: 720px) {
 	.grid {
 		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 700px) {
+	.contact-section {
+		padding: 88px 0;
+	}
+
+	.section-inner {
+		padding: 0 16px;
+	}
+
+	.grid {
+		margin-top: 32px;
 	}
 }

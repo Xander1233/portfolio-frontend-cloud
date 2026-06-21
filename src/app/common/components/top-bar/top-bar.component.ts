@@ -12,6 +12,14 @@ export class TopBarComponent implements OnInit {
 
 	about: About = { headline: '', content: '', cv_link: '' };
 
+	links: { name: string; link: string }[] = [
+		{ name: 'Stack', link: '#stack' },
+		{ name: 'Work', link: '#work' },
+		{ name: 'Experience', link: '#experience' },
+		{ name: 'Testimonials', link: '#testimonials' },
+		{ name: 'Contact', link: '#contact' }
+	];
+
 	constructor(public api: APIService) {}
 
 	ngOnInit(): void {

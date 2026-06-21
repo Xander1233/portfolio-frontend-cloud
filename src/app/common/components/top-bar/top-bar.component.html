@@ -5,10 +5,7 @@
 			<span class="name">David Neidhart</span>
 		</a>
 		<nav class="navigation">
-			<a href="#stack" class="nav-button">Stack</a>
-			<a href="#work" class="nav-button">Work</a>
-			<a href="#experience" class="nav-button">Experience</a>
-			<a href="#contact" class="nav-button">Contact</a>
+			<a *ngFor="let link of links" [href]="link.link" class="nav-button">{{ link.name }}</a>
 		</nav>
 		<a *ngIf="about.cv_link" [href]="about.cv_link" target="_blank" rel="noopener noreferrer" class="cv-link">
 			Resume

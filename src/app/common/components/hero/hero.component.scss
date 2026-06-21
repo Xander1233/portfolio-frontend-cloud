@@ -185,3 +185,23 @@
 		background: rgba(255, 255, 255, 0.06);
 	}
 }
+
+@media (max-width: 768px) {
+	.hero {
+		min-height: auto;
+		padding: 96px 0 72px;
+	}
+
+	.hero-inner {
+		padding: 0 16px;
+	}
+
+	.description {
+		max-width: 100%;
+	}
+
+	.meta {
+		flex-wrap: wrap;
+		gap: 10px 14px;
+	}
+}
