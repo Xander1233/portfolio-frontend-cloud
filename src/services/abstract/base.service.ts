@@ -6,7 +6,7 @@ export abstract class Base {
 
 	private base = 'https://api.david-neidhart.de';
 
-	private static readonly DEFAULT_HEADERS = new HttpHeaders({ 'X-Requested-With': 'XMLHttpRequest' });
+	private static readonly DEFAULT_HEADERS = new HttpHeaders({ });
 
 	constructor(private http: HttpClient, private basePath: string, baseUrl: string) {
 		this.basePath = this.basePath.replace(/^\/+|\/+$/g, '');
