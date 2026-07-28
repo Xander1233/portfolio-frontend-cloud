@@ -14,7 +14,7 @@ export class TopBarComponent implements OnInit {
 
 	links: { name: string; link: string }[] = [
 		{ name: 'Stack', link: '#stack' },
-		{ name: 'Work', link: '#work' },
+		{ name: 'Projects', link: '#work' },
 		{ name: 'Experience', link: '#experience' },
 		{ name: 'Testimonials', link: '#testimonials' },
 		{ name: 'Contact', link: '#contact' }
