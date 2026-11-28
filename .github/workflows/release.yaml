@@ -96,7 +96,7 @@ jobs:
       - name: Invalidate CloudFront cache
         run: |
           aws cloudfront create-invalidation \
-            --distribution-id E253DHLGZ1OOE7 \
+            --distribution-id E3G0Y8M1KB3IUN \
             --paths "/*"
 
       - name: Image digest
